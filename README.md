@@ -1,20 +1,15 @@
+<div align="center">
+  <h1>Hi 👋, I'm Aditya</h1>
+  <h3>An aspiring Software & AI/ML Developer from India</h3>
 
-<!-- Retro Glass Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=210&section=header&text=Hi%2C%20I'm%20Aditya&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=An%20aspiring%20Software%20%26%20AI%2FML%20Developer%20from%20India&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-</p>
-
-<!-- Retro Terminal Typing Effect -->
-<p align="center">
   <a href="https://github.com/adityakuranedev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=Software+%26+AI%2FML+Developer+from+India;Building+AI-Powered+Movie+Dubbing+System;I+love+turning+ideas+into+working+software!" alt="Typing SVG" />
   </a>
-</p>
 
-<!-- Profile Views Badge -->
-<p align="center">
+  <br/>
+
   <img src="https://komarev.com/ghpvc/?username=adityakuranedev&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge" alt="adityakuranedev" />
-</p>
+</div>
 
 <br/>
 
@@ -33,13 +28,12 @@
 
 ### 🌐 Connect With Me
 
-
 <p align="center">
   <a href="https://twitter.com/adityakurane5" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-0f172a?style=for-the-badge&logo=x&logoColor=00f5d4" alt="Twitter" />
   </a>
   <a href="https://linkedin.com/in/aditya-kurane-3a4936200" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjgtLjggMS44LTEuOCAxLjh6bTEyLjUgMTAuM2gtM3YtNC43YzAtMS4xLS40LTEuOS0xLjQtMS45LS44IDAtMS4yLjUtMS40IDEtLjEuMi0uMS41LS4xLjh2NC44aC0zdi05aDIuOXYxLjJjLjQtLjYgMS4xLTEuNSAyLjctMS41IDIgMCAzLjQgMS4zIDMuNCA0LjF2NS4yeiIvPjwvc3ZnPg==" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/aditya_kurane07" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=ff2a85" alt="Instagram" />
@@ -106,9 +100,4 @@
 <p align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=adityakuranedev&show_icons=true&bg_color=45,0f172a,1e1b4b&title_color=00f5d4&text_color=e2e8f0&icon_color=ff2a85&border_color=38bdf8&border_radius=12" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakuranedev&layout=compact&bg_color=45,0f172a,1e1b4b&title_color=00f5d4&text_color=e2e8f0&border_color=38bdf8&border_radius=12" alt="Top Languages" />
-</p>
-
-<!-- Retro Glass Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=110&section=footer" width="100%" />
 </p>
