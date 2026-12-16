@@ -1,6 +1,7 @@
+
 <!-- Retro Glass Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=210&section=header&text=Hi%20👋,%20I'm%20Aditya&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=An%20aspiring%20Software%20%26%20AI/ML%20Developer%20from%20India&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=210&section=header&text=Hi%2C%20I'm%20Aditya&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=An%20aspiring%20Software%20%26%20AI%2FML%20Developer%20from%20India&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 </p>
 
 <!-- Retro Terminal Typing Effect -->
@@ -32,12 +33,13 @@
 
 ### 🌐 Connect With Me
 
+
 <p align="center">
   <a href="https://twitter.com/adityakurane5" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-0f172a?style=for-the-badge&logo=twitter&logoColor=00f5d4" alt="Twitter" />
+    <img src="https://img.shields.io/badge/Twitter-0f172a?style=for-the-badge&logo=x&logoColor=00f5d4" alt="Twitter" />
   </a>
   <a href="https://linkedin.com/in/aditya-kurane-3a4936200" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/aditya_kurane07" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=ff2a85" alt="Instagram" />
